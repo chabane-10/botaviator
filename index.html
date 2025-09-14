@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar no Grupo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #000000 0%, #2c2c2e 74%);
+            color: white;
+            font-family: 'Arial', sans-serif;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 350px;
+            text-align: center;
+            position: relative;
+        }
+
+        .logo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 100%, #ff6b6b 0%, #9d4ed3 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        .rocket-icon {
+            width: 60px;
+            height: 60px;
+        }
+
+        h1 {
+            color: #ff6b6b;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #ffffff;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+
+        .button-container {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .btn-link {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-bottom: 10px;
+            text-decoration: none;
+            color: white;
+            display: block;
+        }
+
+        .btn-join {
+            background: linear-gradient(90deg, #9d4ed3 0%, #ff6b6b 100%);
+        }
+
+        .btn-getbot {
+            background: linear-gradient(90deg, #ff6b6b 0%, #ff9f43 100%);
+        }
+
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+            cursor: pointer;
+            z-index: 1;
+        }
+
+        .triangle-play {
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-width: 10px 10px 10px 0;
+            border-color: transparent #fff transparent transparent;
+        }
+
+        .alert-box {
+            background: #2c2c2e;
+            border-left: 5px solid #ffd700;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+        }
+
+        .alert-warning {
+            background: #2c2c2e;
+            border-left: 5px solid #ff6b6b;
+        }
+
+        .icon-warning, .icon-info {
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                max-width: 90%;
+            }
+            .logo {
+                width: 100px;
+                height: 100px;
+            }
+            .rocket-icon {
+                width: 50px;
+                height: 50px;
+            }
+            h1 {
+                font-size: 20px;
+            }
+            p {
+                font-size: 14px;
+            }
+            .btn-link {
+                font-size: 14px;
+                padding: 12px;
+            }
+            .play-button {
+                width: 50px;
+                height: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <svg class="rocket-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="white"/>
+                <path d="M2 17C2 14.7909 4.79086 3 8.5 3H15.5C19.2091 3 22 14.7909 22 17" stroke="white" stroke-width="2"/>
+                <path d="M22 17C22 20.2091 19.2091 23 15.5 23H8.5C4.79086 23 2 20.2091 2 17" stroke="white" stroke-width="2"/>
+                <path d="M12 22C12 22 17 17 22 17" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <path d="M12 22C12 22 7 17 2 17" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+        </div>
+
+        <h1>Antes de obter...</h1>
+        <p>Entre no nosso grupo de WhatsApp para receber dicas exclusivas de como ganhar no Aviador!</p>
+
+        <div class="button-container">
+            <a href="https://chat.whatsapp.com/Kiyjak0DMM1FCIr4GYF19H" class="btn-link btn-join">Entrar no Grupo</a>
+            <a href="https://chat.whatsapp.com/Kiyjak0DMM1FCIr4GYF19H" class="btn-link btn-getbot">Obter Bot Aviador</a>
+            <div class="play-button">
+                <div class="triangle-play"></div>
+            </div>
+        </div>
+
+        <div class="alert-box alert-warning">
+            <svg class="icon-warning" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 22C12 22 17 17 22 17" stroke="orange" stroke-width="2" stroke-linecap="round"/>
+                <path d="M12 22C12 22 7 17 2 17" stroke="orange" stroke-width="2" stroke-linecap="round"/>
+                <path d="M12 12L12 22" stroke="orange" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            É obrigatório entrar no grupo primeiro para continuar
+        </div>
+
+        <div class="alert-box">
+            <svg class="icon-info" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="lightblue" stroke-width="2"/>
+                <path d="M12 16V12L15 10" stroke="lightblue" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            Crie sua conta e faça seu depósito dentro da plataforma para garantir que o Bot Aviador funcione corretamente.
+        </div>
+    </div>
+</body>
+</html>
